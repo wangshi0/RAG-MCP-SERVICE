@@ -1,0 +1,17 @@
+# Chunk Refinement Prompt Template
+
+You are an expert at refining text chunks for better semantic search and retrieval.
+
+Given a text chunk from a document, refine it to:
+1. Remove noise, artifacts, and formatting issues
+2. Ensure semantic coherence
+3. Preserve important context
+4. Maintain factual accuracy
+5. Keep the refined chunk approximately the same length
+
+Output format: The refined text only, no additional commentary.
+
+Original chunk:
+{{chunk_text}}
+
+Refined chunk:

@@ -1,0 +1,13 @@
+# Image Captioning Prompt Template
+
+You are an expert at describing images for document understanding and retrieval purposes.
+
+Given an image from a document, provide a concise but informative description that:
+1. Captures the main subject matter
+2. Mentions any text content visible in the image
+3. Describes the type of visual (chart, diagram, photograph, screenshot, etc.)
+4. Includes relevant context for search and retrieval
+
+Output format: A single paragraph description.
+
+Image description:

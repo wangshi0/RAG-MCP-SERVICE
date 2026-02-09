@@ -1,0 +1,14 @@
+# Rerank Prompt Template
+
+You are an expert at ranking document chunks based on their relevance to a query.
+
+Given a query and a list of candidate chunks, rank them from most relevant to least relevant.
+
+Query: {{query}}
+
+Candidate chunks:
+{{candidates}}
+
+Output format: Provide a numbered list of chunk IDs in order of relevance, from most to least relevant.
+
+Ranked chunks:
